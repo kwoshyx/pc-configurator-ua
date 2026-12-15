@@ -1,3 +1,11 @@
-const SEARCH_URL={Telemart:'https://telemart.ua/ua/search/?search_que=',Elmir:'https://elmir.ua/ua/search/?search_que=',Rozetka:'https://rozetka.com.ua/ua/search/?text=',Foxtrot:'https://www.foxtrot.com.ua/uk/search?query='};
-const _load=load;
-load=function(c){return _load(c).then(a=>{a.forEach(p=>p.offers.forEach(o=>{if(!o.url)o.url=(SEARCH_URL[o.store]||SEARCH_URL.Telemart)+encodeURIComponent(p.mpn||p.name)}));return a})};
+document.head.appendChild(Object.assign(document.createElement('script'),{src:'search.js'}));
+(async()=>{
+  let changed=false;
+  try{const c=await (await fetch('catalog.json?'+Date.now())).json();
+    for(const p of (c.products||[])){if(PRODUCTS.some(x=>x.id===p.id))continue;
+      PRODUCTS.push(Object.assign({brand:p.name.split(' ')[0],color:'—',tdp:0,perf:50,attrs:{},offers:[],stock:'in'},p));changed=true}}catch(e){}
+  try{const d=await (await fetch('prices.json?'+Date.now())).json();
+    for(const p of PRODUCTS){const l=d.items&&d.items[p.id];if(l){p.offers=l.map(o=>({...o}));if(l.length&&l[0].img)p.img=l.find(o=>o.img).img;changed=true}}
+    document.getElementById('rates').insertAdjacentText('beforeend',' · цены обновлены '+new Date(d.updated).toLocaleString('ru-RU'))}catch(e){}
+  if(changed)render();
+})();
