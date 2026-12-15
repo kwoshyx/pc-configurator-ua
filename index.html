@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Конфигуратор ПК — цены магазинов Украины</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>PC<span>Config</span> UA</h1><span>Конфигуратор ПК: Telemart · Elmir · AliExpress</span><div class="rates" id="rates"></div></header>
+<div class="layout"><aside class="panel steps" id="steps"></aside>
+<main class="panel"><div class="row"><h2 id="ctitle" style="margin:0"></h2></div>
+<div class="row"><input type="text" id="q" placeholder="Поиск по названию…"><input type="number" id="pmin" placeholder="Цена от" style="width:100px"><input type="number" id="pmax" placeholder="Цена до" style="width:100px">
+<select id="sort"><option value="asc">Дешевле</option><option value="desc">Дороже</option><option value="perf">По производительности</option><option value="val">Цена/качество</option></select>
+<label><input type="checkbox" id="onlycompat" checked> Только совместимые</label><label><input type="checkbox" id="onlystock"> Только в наличии</label>
+<button class="btn sec" id="reset">Сбросить фильтры</button></div>
+<div id="best"></div><div class="filters" id="filters"></div><div class="list" id="list"></div></main>
+<aside class="panel sum" id="sum"></aside></div><div id="pop"></div><script src="data.js"></script><script src="app.js"></script></body></html>
