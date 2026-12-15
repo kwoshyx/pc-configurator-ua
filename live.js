@@ -1,4 +1,4 @@
-document.head.appendChild(Object.assign(document.createElement('script'),{src:'search.js'}));
+['fix.js','config.js','search.js','worker-client.js'].forEach(f=>{const s=document.createElement('script');s.src=f;s.async=false;document.head.appendChild(s)});
 (async()=>{
   let changed=false;
   try{const c=await (await fetch('catalog.json?'+Date.now())).json();

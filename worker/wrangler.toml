@@ -1,0 +1,6 @@
+name = "lisi4ka-worker"
+main = "index.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://kwoshyx.github.io"
