@@ -967,6 +967,662 @@
      "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
     }
    ]
+  },
+  {
+   "id": "u1kshfu3",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GF RTX 5060 8GB GDDR7 Windforce Max OC (GV-N5060WF2MAX OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 31899,
+     "url": "https://comfy.ua/ua/videokarta-gigabyte-gf-rtx-5060-8gb-gddr7-windforce-max-oc-gv-n5060wf2max-oc-8gd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u8ar0ob",
+   "cat": "gpu",
+   "name": "Відеокарта Palit GF RTX 5060 Ti 8GB GDDR7 Dual (NE7506T019P1-GB2062D)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 136734,
+     "url": "https://comfy.ua/ua/videokarta-palit-gf-rtx-5060-ti-8gb-gddr7-dual-ne7506t019p1-gb2062d.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ujl5aw8",
+   "cat": "gpu",
+   "name": "Відеокарта Asus Nvidia RTX 5060 DUAL (DUAL-RTX5060-O8G)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 633999,
+     "url": "https://comfy.ua/ua/videokarta-asus-nvidia-rtx-5060-dual-dual-rtx5060-o8g.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ueoledk",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 8GB GDDR7 EAGLE OC (GV-N5060EAGLE_OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 432999,
+     "url": "https://comfy.ua/ua/videokarta-gigabyte-geforce-rtx-5060-8gb-gddr7-eagle-oc-gv-n5060eagle-oc-8gd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ujqz86j",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GF RTX 5060 8GB GDDR7 Gaming OC (GV-N5060GAMING OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 233999,
+     "url": "https://comfy.ua/ua/videokarta-gigabyte-gf-rtx-5060-8gb-gddr7-gaming-oc-gv-n5060gaming-oc-8gd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1x1015d",
+   "cat": "gpu",
+   "name": "Відеокарта MSI GeForce RTX 5060 Ti 16GB 128bit 2602/28000 MHz (GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2008_0_1_r07E3v_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 54832,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-msi-geforce-rtx-5060-ti-16gb-gddr7-ventus-2x-oc-plus.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2008_0_1_r07E3v_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u1mbtqk8",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 Ti EAGLE OC ICE 16G GDDR7 128bit 2572/28000MHz (GV-N506TEAGLEOC ICE-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_1969_0_1_SbX6Fz_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 47618,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-eagle-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_1969_0_1_SbX6Fz_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "uid3s9w",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti AERO OC 8G 8GB 128bit 2647/28000MHz (GV-N506TAERO OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_1980_0_1_l572FC_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 40609,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-nvidia-gv-n506taero-oc-8gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_1980_0_1_l572FC_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "upw2h0h",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti WINDFORCE OC 8G 8GB 128bit 2587/28000MHz (GV-N506TWF2OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 40609,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-nvidia-gv-n506twf2oc-8gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png"
+    }
+   ]
+  },
+  {
+   "id": "u14qna1a",
+   "cat": "gpu",
+   "name": "Відеокарта ASUS NVIDIA PRIME GeForce RTX 5060 Ti 16ГБ 128 біт 2617/1750МГц (PRIME-RTX5060TI-O16G)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 56688,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-asus-nvidia-prime-rtx5060ti-o16g.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "u1b4w6hu",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti 16GB 128bit 2617/28000MHz EAGLE MAX OC (GV-N506TEAGLEMAX OC-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 51450,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-eagle-max-oc-gv-n506teaglemax-oc-16gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "u14rmulg",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti GAMING OC 8G 8GB 128bit 2647/28000MHz (GV-N506TGAMING OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_1982_0_1_cxmdzf_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 38570,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-nvidia-gv-n506tgaming-oc-8gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_1982_0_1_cxmdzf_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u1ap0q7i",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 TI 16GB 128bit 2572/28000MHz EAGLE OC (GV-N506TEAGLE OC-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2089_0_1_nmMzIB_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 74051,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-nvidia-gv-n506teagle-oc-16gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2089_0_1_nmMzIB_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u10pevm4",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 TI 16GB 128bit 2572/28000MHz WINDFORCE Max OC (GV-N506TWF2MAX OC-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 77578,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-nvidia-gv-n506twf2max-oc-16gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "u1sx9nw6",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 8GB 128bit 2512/28000MHz OC Low Profile (GV-N5060OC-8GL)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2150_0_1_lD6HA6_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 32856,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-geforce-rtx-5060-8gb-gddr7-oc-low-profile-gv-n5060oc-8gl.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2150_0_1_lD6HA6_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u16yh6ne",
+   "cat": "gpu",
+   "name": "Відеокарта ASUS GeForce RTX 5060 Ti 8GB GDDR7 AERO (GV-N506TAERO_OC-8GD)Кешбек2 200 ₴44 000₴",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": "https://www.citrus.ua/_next/image/?url=https%3A%2F%2Fcdn.citrus.ua%2Fimgcache%2Fsize_180%2Fuploads%2Fshop%2F1%2F7%2F1774034883-539800105-opt.webp&w=256&q=60",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 2200,
+     "url": "https://www.citrus.ua/videokarti/videokarta-asus-geforce-rtx-5060-ti-8gb-gddr7-aero-gv-n506taero-oc-8gd-789996.html",
+     "stock": "in",
+     "img": "https://www.citrus.ua/_next/image/?url=https%3A%2F%2Fcdn.citrus.ua%2Fimgcache%2Fsize_180%2Fuploads%2Fshop%2F1%2F7%2F1774034883-539800105-opt.webp&w=256&q=60"
+    }
+   ]
+  },
+  {
+   "id": "u1e4hkwk",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 16GB / Ryzen 7 9800X3D / RAM 32GB / SSD 1TB / Win 11 (R7A23694)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 169919,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-16gb-ryzen-7-9800x3d-ram-32gb-ssd-1tb-win-11-r7a23694.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ucb8xvc",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 TI / Ryzen 5 5500X3D / RAM 32GB / SSD 1TB (R5G23207)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 82499,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ti-ryzen-5-5500x3d-ram-32gb-ssd-1tb-r5g23207.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ui1yfym",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 16GB / Ryzen 7 7800X3D / RAM 32GB / SSD 1TB / Win 11 (R7A23614)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 157499,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-16gb-ryzen-7-7800x3d-ram-32gb-ssd-1tb-win-11-r7a23614.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1pdnbrl",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 16GB / Ryzen 9 9900X3D / RAM 32GB / SSD 1TB / Win 11 (R9A23694)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 185229,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-16gb-ryzen-9-9900x3d-ram-32gb-ssd-1tb-win-11-r9a23694.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1upimfc",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 TI / Ryzen 5 5500X3D / RAM 32GB / SSD 500GB (R5G23206)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 79499,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ti-ryzen-5-5500x3d-ram-32gb-ssd-500gb-r5g23206.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ukr9kr3",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 / Ryzen 5 5500X3D / RAM 32GB / SSD 1TB (R5G23203)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 87799,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ryzen-5-5500x3d-ram-32gb-ssd-1tb-r5g23203.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1ghtwul",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 16GB / Ryzen 7 9800X3D / RAM 64GB / SSD 1TB + SSD 500GB / Win 11 (R7A23699)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 236879,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-16gb-ryzen-7-9800x3d-ram-64gb-ssd-1tb-ssd-500gb-win-11-r7a23699.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1xk3t0h",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 TI / Ryzen 5 7500F/ RAM 32GB / SSD 2TB / Win 11(R5G23221)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 113799,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ti-ryzen-5-7500f-ram-32gb-ssd-2tb-win-11-r5g23221.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "udqlonz",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 / Ryzen 5 5500X3D / RAM 32GB / SSD 500GB (R5G23202)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 84699,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ryzen-5-5500x3d-ram-32gb-ssd-500gb-r5g23202.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uiwq36j",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 TI / Core i5 14400F / RAM 32GB / SSD 2TB / Win 11(I5G23241)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 117499,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ti-core-i5-14400f-ram-32gb-ssd-2tb-win-11-i5g23241.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1gm4pgd",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Performance (RTX 5060 TI / Core i5 14400F / RAM 32GB / SSD 1TB / Win 11(I5G23240)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 91399,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-performance-rtx-5060-ti-core-i5-14400f-ram-32gb-ssd-1tb-win-11-i5g23240.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uoanjxr",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 8GB / Ryzen 5 5500X3D / RAM 32GB / SSD 1TB / Win 11 (R5A23666)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 97559,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-8gb-ryzen-5-5500x3d-ram-32gb-ssd-1tb-win-11-r5a23666.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1f2211p",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 8GB / Ryzen 5 5500X3D / RAM 32GB / SSD 1TB + SSD 500GB / Win 11 (R5A23667)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 104009,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-8gb-ryzen-5-5500x3d-ram-32gb-ssd-1tb-ssd-500gb-win-11-r5a23667.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u2y3kt1",
+   "cat": "ssd",
+   "name": "Комп'ютер COBRA Apex (RTX 5060 Ti 8GB / Ryzen 5 5500X3D / RAM 64GB / SSD 1TB / Win 11 (R5A23670)",
+   "brand": "Комп'ютер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {
+    "cap": "8 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 129609,
+     "url": "https://allo.ua/ua/kompjutery/komp-juter-cobra-apex-rtx-5060-ti-8gb-ryzen-5-5500x3d-ram-64gb-ssd-1tb-win-11-r5a23670.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
   }
  ]
 }
