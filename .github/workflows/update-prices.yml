@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4 pillow
-      - run: python scraper/scrape.py
+      - run: python scraper/run.py
       - name: Commit db and photos
         run: |
           git config user.name 'price-bot'

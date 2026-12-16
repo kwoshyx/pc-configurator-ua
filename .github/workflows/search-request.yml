@@ -14,19 +14,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests beautifulsoup4
+      - run: pip install requests beautifulsoup4 pillow
       - name: Search shops
         env:
           TITLE: ${{ github.event.issue.title }}
         run: |
           Q="${TITLE#search:}"
-          python scraper/scrape.py --query "$Q"
+          python scraper/run.py --query "$Q"
       - name: Commit db
         run: |
           git config user.name 'price-bot'
           git config user.email 'bot@users.noreply.github.com'
-          git add db
-          git diff --cached --quiet || (git commit -m 'Add search results' && git push)
+          git add db img
+          git diff --cached --quiet || (git commit -m 'Add search results' && git pull --rebase && git push)
       - name: Close issue
         env:
           GH_TOKEN: ${{ github.token }}
