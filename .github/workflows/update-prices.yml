@@ -3,22 +3,27 @@ on:
   schedule:
     - cron: '0 3 * * *'
   workflow_dispatch:
+  push:
+    paths: ['scraper/**']
+concurrency:
+  group: crawl
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests beautifulsoup4
+      - run: pip install requests beautifulsoup4 pillow
       - run: python scraper/scrape.py
-      - name: Commit db
+      - name: Commit db and photos
         run: |
           git config user.name 'price-bot'
           git config user.email 'bot@users.noreply.github.com'
-          git add db
-          git diff --cached --quiet || (git commit -m 'Update db' && git push)
+          git add db img
+          git diff --cached --quiet || (git commit -m 'Update db' && git pull --rebase && git push)
