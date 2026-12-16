@@ -1623,6 +1623,674 @@
      "img": null
     }
    ]
+  },
+  {
+   "id": "uu4w5en",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B850M EAGLE WF6E ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 16532,
+     "url": "https://brain.com.ua/ukr/Materinska_plata_GIGABYTE_B850M_EAGLE_WF6E_ICE-p1305009.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1b6jbvy",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX5070 12Gb EAGLE OC ICE SFF (GV-N5070EAGLEOC ICE-12GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "12 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 32702,
+     "url": "https://brain.com.ua/ukr/Videokarta_GIGABYTE_GeForce_RTX5070_12Gb_EAGLE_OC_ICE_SFF_GV-N5070EAGLEOC_ICE-12GD-p1197007.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u15rs604",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE Z890M AORUS ELITE WIFI7 ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 13099,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-z890m-aorus-elite-wifi7-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png"
+    },
+    {
+     "store": "Brain",
+     "price": 97472,
+     "url": "https://brain.com.ua/ukr/Materinska_plata_GIGABYTE_Z890M_AORUS_ELITE_WIFI7_ICE-p1158463.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uct7nqe",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX5060Ti 16Gb EAGLE OC ICE (GV-N506TEAGLEOC ICE-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "16 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 815,
+     "url": "https://brain.com.ua/ukr/Videokarta_GIGABYTE_GeForce_RTX5060Ti_16Gb_EAGLE_OC_ICE_GV-N506TEAGLEOC_ICE-16GD-p1218876.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u64iy8t",
+   "cat": "psu",
+   "name": "Блок живлення GIGABYTE 550W (GP-P550SS ICE)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 550
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 88202,
+     "url": "https://brain.com.ua/ukr/Blok_jhivlennya_GIGABYTE_550W_GP-P550SS_ICE-p1197570.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uj9ftnn",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE Z890 AORUS ELITE X ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 33522,
+     "url": "https://brain.com.ua/ukr/Materinska_plata_GIGABYTE_Z890_AORUS_ELITE_X_ICE-p1158460.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uplxjph",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE Z890 AORUS PRO ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 16336,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-z890-aorus-pro-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    },
+    {
+     "store": "Brain",
+     "price": 69572,
+     "url": "https://brain.com.ua/ukr/Materinska_plata_GIGABYTE_Z890_AORUS_PRO_ICE-p1158452.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u11ny34d",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE Z890 AORUS ELITE WIFI7 ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 1776,
+     "url": "https://brain.com.ua/ukr/Materinska_plata_GIGABYTE_Z890_AORUS_ELITE_WIFI7_ICE-p1158453.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1ffje9o",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B850 SAM5 MATX (B850M EAGLE WF6E ICE)Кешбек369 ₴7 399₴",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "Micro-ATX"
+   },
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1776973909-629567976-opt.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 369,
+     "url": "https://www.citrus.ua/materinski-plati/materinska-plata-gigabyte-b850-sam5-matx-b850m-eagle-wf6e-ice-791554.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1776973909-629567976-opt.webp"
+    }
+   ]
+  },
+  {
+   "id": "u1h1mpe4",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE X870E SAM5 ATX (X870E A ELITE WF7 ICE 1.2)Кешбек764 ₴15 299₴",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1777042622-x870e-aorus-elite-wifi7-ice-02-opt.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 764,
+     "url": "https://www.citrus.ua/materinski-plati/materinska-plata-gigabyte-x870e-sam5-atx-x870e-a-elite-wf7-ice-12-791566.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1777042622-x870e-aorus-elite-wifi7-ice-02-opt.webp"
+    }
+   ]
+  },
+  {
+   "id": "u1u7ofbb",
+   "cat": "cooler",
+   "name": "Система рідинного охолодження для процесора GIGABYTE GAMING 240 ICE (GP-GME 240I)Кешбек117 ₴2 349₴",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1779359215-791658-4.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 117,
+     "url": "https://www.citrus.ua/sistemy-zhidkostnogo-okhlazhdeniya/sistema-ridinnogo-okholodzhennya-dlya-protsesora-gigabyte-gaming-240-ice-gp-gme-240i-791658.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1779359215-791658-4.webp"
+    }
+   ]
+  },
+  {
+   "id": "u1m83vtp",
+   "cat": "cpu",
+   "name": "Ноутбук Dell Plus 16 Intel Core Ultra 9 288V 32Gb/1Tb (LDB16250-9052BLU-PUS) Ice Blue (Відновлений, Як новий)",
+   "brand": "Ноутбук",
+   "color": "—",
+   "tdp": 90,
+   "perf": 50,
+   "attrs": {
+    "cap": "32 ГБ"
+   },
+   "img": "https://cdn.comfy.ua/media/label/REFopenbox.svg",
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 80299,
+     "url": "https://comfy.ua/ua/noutbuk-dell-plus-16-intel-core-ultra-9-288v-32gb-1tb-ldb16250-9052blu-pus-ice-blue-vidnovlenij-jak-novij.html",
+     "stock": "in",
+     "img": "https://cdn.comfy.ua/media/label/REFopenbox.svg"
+    }
+   ]
+  },
+  {
+   "id": "u1l2g5ry",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Gigabyte 650W (GP-P650SS ICE)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 650
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 2599,
+     "url": "https://comfy.ua/ua/blok-pitanija-dlja-pk-gigabyte-650w-gp-p650ss.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u18gqpec",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 10149,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-b850m-aorus-elite-wifi6e-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png"
+    },
+    {
+     "store": "Allo",
+     "price": 11943,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-b850m-aorus-elite-wifi6e-ice-1-30382264.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1a3ntsp",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5070 12GB GDDR7 EAGLE OC ICE 192bit 2512/28000MHz (GV-N5070EAGLEOC_ICE-12GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {
+    "cap": "12 ГБ"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2000_0_1_Zt6fQp_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 60950,
+     "url": "https://www.foxtrot.com.ua/uk/shop/videokartiy-gigabyte-geforce-rtx-5070-12gb-gddr7-eagle-oc-ice-gv-n5070eagleoc-ice-12gd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22333_2000_0_1_Zt6fQp_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "utsa57t",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B850 AORUS ELITE WIFI7 ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 11049,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-b850-aorus-elite-wifi7-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    },
+    {
+     "store": "Allo",
+     "price": 13590,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-b850-aorus-elite-wifi7-ice-1-30382252.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u2q3m3i",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE X870E AORUS MASTER X3D ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 29099,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-x870e-a-master-x3d-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    },
+    {
+     "store": "Allo",
+     "price": 32333,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-x870e-aorus-master-x3d-ice.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u157l1mf",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B850 AORUS STEALTH ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 16677,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-b850-a-stealth-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "u1te4lut",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B850M EAGLE WIFI6E ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22334_2272_0_1_99cLkE_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 8095,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-b850m-eagle-wifi6e-ice.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_22334_2272_0_1_99cLkE_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u1k1lgbc",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE X870E AORUS ELITE WIFI7 ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 15699,
+     "url": "https://www.foxtrot.com.ua/uk/shop/materinskie-platiy-gigabyte-x870e-aorus-elite-wifi7-ice-socket-am5.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_47199_1_12_Q3sQKA.png"
+    }
+   ]
+  },
+  {
+   "id": "u12usqj5",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE X870 AORUS ELITE WIFI7 ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 12775,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-x870-aorus-elite-wifi7-ice-1-30382261.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u4dhwfc",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE B650 AORUS ELITE AX ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 11896,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-b650-aorus-elite-ax-ice-1-30382227.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1vi2z8f",
+   "cat": "mb",
+   "name": "Материнська плата GIGABYTE X870 AORUS STEALTH ICE",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 24329,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-x870-aorus-stealth-ice-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1dpw67m",
+   "cat": "cooler",
+   "name": "Кулер до корпусу GIGABYTE GP-ECFAN1203 ICE",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3779,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-gigabyte-gp-ecfan1203-ice-2.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u7olt5h",
+   "cat": "cooler",
+   "name": "Система водяного охолодження Gigabyte AORUS WATERFORCE II 360 ICE 360 мм 3x120 мм ARGB 2300 об/хв White",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 8339,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/sistema-vodjanogo-ohlazhdenija-gigabyte-aorus-waterforce-ii-360-ice-360-mm-3x120-mm-argb-2300-ob-min-white.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u19f9n7t",
+   "cat": "case",
+   "name": "Вентилятор для корпуса Gigabyte EZ Chain RVS Fan 120 Ice PWM 120 мм 2200 об/мин 3 Pack White (GP-GBT EZRVSFAN1203 ICE)",
+   "brand": "Вентилятор",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3131,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/ventiljator-dlja-korpusa-gigabyte-ez-chain-rvs-fan-120-ice-pwm-120-mm-2200-ob-min-3-pack-white-gp-gbt-ezrvsfan1203-ice.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1o2xrrd",
+   "cat": "case",
+   "name": "Вентилятор для корпуса Gigabyte Aorus EZ Chain Fan 120 Ice PWM 120 мм 2000 об/хв 3 Pack White (GP-ECFAN1203 ICE)",
+   "brand": "Вентилятор",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3988,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/ventiljator-dlja-korpusa-gigabyte-aorus-ez-chain-fan-120-ice-pwm-120-mm-2000-ob-hv-3-pack-white-gp-ecfan1203-ice.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "udwd0xv",
+   "cat": "case",
+   "name": "Вентилятор для корпуса Gigabyte EZ Chain Fan 120 Ice PWM 120 мм 2200 об/мин 3 Pack White (GP-GBT EZFAN1203 ICE)",
+   "brand": "Вентилятор",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 2964,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/ventiljator-dlja-korpusa-gigabyte-ez-chain-fan-120-ice-pwm-120-mm-2200-ob-min-3-pack-white-gp-gbt-ezfan1203-ice.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1kefmr5",
+   "cat": "ram",
+   "name": "Материнська плата GIGABYTE AORUS X870E Master X3D Ice ATX sAM5 AMD X870E 4xDDR5 5xM.2 2xSATA HDMI 2xUSB4 10 GbE White",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 8,
+   "perf": 50,
+   "attrs": {
+    "mem": "DDR5",
+    "cap": "10 ГБ"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 39139,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-aorus-x870e-master-x3d-ice-atx-sam5-amd-x870e-4xddr5-5xm-2-2xsata-hdmi-2xusb4-10-gbe-white.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
   }
  ]
 }
