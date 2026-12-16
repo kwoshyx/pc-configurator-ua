@@ -2525,6 +2525,95 @@
      "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792160999-steatite-cube-50l-front.webp"
     }
    ]
+  },
+  {
+   "id": "ud671vh",
+   "cat": "psu",
+   "name": "Бойлер ATLANTIC Steatite Elite VM 080 D400S-2-BC (1500W) White (851407)",
+   "brand": "Бойлер",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 1500
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_41_2375_0_1_TVe9B5_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 9399,
+     "url": "https://www.foxtrot.com.ua/uk/shop/vodonagrevateli_atlantic_steatite_elite_vm_80_d400s_2_bc_white_851407.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_41_2375_0_1_TVe9B5_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u1lzvwtq",
+   "cat": "psu",
+   "name": "Бойлер ATLANTIC Steatite Elite VM 050 D400S-2-BC (1500W) White (841361)",
+   "brand": "Бойлер",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 1500
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_41_2374_0_1_LJE7J0_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 8799,
+     "url": "https://www.foxtrot.com.ua/uk/shop/vodonagrevateli_atlantic_steatite_elite_vm_50_d400s_2_bc_white_841361__41_2374.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_41_2374_0_1_LJE7J0_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u196qsry",
+   "cat": "psu",
+   "name": "Бойлер ATLANTIC Steatite Elite VM 100 D400S-2-BC (1500W) White (861376)",
+   "brand": "Бойлер",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 1500
+   },
+   "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_41_2376_0_1_CbGRJq_Small.jpg",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 10399,
+     "url": "https://www.foxtrot.com.ua/uk/shop/vodonagrevateli_atlantic_steatite_elite_vm_100_d400s_2_bc_white_861376.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/PhotoNew/img_0_41_2376_0_1_CbGRJq_Small.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u1b0poy",
+   "cat": "case",
+   "name": "Планшет LENOVO Tab Plus Gen 2 8/128GB Wi-Fi + Sleeve Case Celectial White (ZAHT0093UA)",
+   "brand": "Планшет",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "cap": "128 ГБ",
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 24999,
+     "url": "https://www.foxtrot.com.ua/uk/shop/planshetiy-lenovo-tab-plus-gen-2-8128-celectial-white-sleeve-case-zaht0093ua.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
   }
  ]
 }
