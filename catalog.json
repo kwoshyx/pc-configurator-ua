@@ -2291,6 +2291,240 @@
      "img": null
     }
    ]
+  },
+  {
+   "id": "u1lqtorf",
+   "cat": "psu",
+   "name": "Водонагрівач Atlantic Steatite Cube WI-FI ES-VM 75 S4 C2 WD (2400W) white (EG)",
+   "brand": "Водонагрівач",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 2400
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 518199,
+     "url": "https://comfy.ua/ua/vodonagrivach-atlantic-steatite-cube-wi-fi-es-vm-75-s4-c2-wd-2400w-white-eg.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1vho2jt",
+   "cat": "case",
+   "name": "Корпус для ПК Qube REEF ARGB White (REEF_GMNU3)",
+   "brand": "Корпус",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 51694,
+     "url": "https://brain.com.ua/ukr/Korpus_Qube_REEF_ARGB_White_REEF_GMNU3-p1102022.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "un0ohbg",
+   "cat": "cooler",
+   "name": "Система рідинного охолодження Qube ZT-240 white",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 24118,
+     "url": "https://brain.com.ua/ukr/Sistema_ridinnogo_oholodjhennya_Qube_ZT-240_white-p1307198.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1ertenf",
+   "cat": "cooler",
+   "name": "Система рідинного охолодження Qube ZT-360 white",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 51694,
+     "url": "https://brain.com.ua/ukr/Sistema_ridinnogo_oholodjhennya_Qube_ZT-360_white-p1340878.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1m1fe3",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Qube M55-1 White",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 27618,
+     "url": "https://brain.com.ua/ukr/Kuler_do_korpusu_Qube_M55-1_White-p1270257.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u6z933",
+   "cat": "case",
+   "name": "Корпус для ПК Qube GERYON White (QBGERYON_FWNU3)",
+   "brand": "Корпус",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 37412,
+     "url": "https://brain.com.ua/ukr/Korpus_Qube_GERYON_White_QBGERYON_FWNU3-p1102017.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1tyopm1",
+   "cat": "cooler",
+   "name": "Кулер до процесора Qube ST-6U3-ST white",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Brain",
+     "price": 63852,
+     "url": "https://brain.com.ua/ukr/Sistema_ridinnogo_oholodjhennya_Qube_ST-6U3-ST_white-p1321591.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ujszymj",
+   "cat": "psu",
+   "name": "Водонагрівач Atlantic Steatite Cube WI-FI ES-VM 100 S4 C2 WD (2400W) white (EG)Кешбек204 ₴20 499₴",
+   "brand": "Водонагрівач",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 2400
+   },
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792167699-1758724222-776065-1-1.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 204,
+     "url": "https://www.citrus.ua/vodonagrevateli/vodonagrivach-atlantic-steatite-cube-wi-fi-es-vm-100-s4-c2-wd-2400w-white-eg-807454.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792167699-1758724222-776065-1-1.webp"
+    }
+   ]
+  },
+  {
+   "id": "u15lgi2g",
+   "cat": "psu",
+   "name": "Водонагрівач Atlantic Steatite Cube VM 75 S4 C 1500W (EG)Кешбек155 ₴15 599₴",
+   "brand": "Водонагрівач",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 1500
+   },
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792147551-steatite-cube-75l-front-min-500x500-1.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 155,
+     "url": "https://www.citrus.ua/vodonagrevateli/vodonagrivach-atlantic-steatite-cube-vm-75-s4-c-1500w-eg-807444.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792147551-steatite-cube-75l-front-min-500x500-1.webp"
+    }
+   ]
+  },
+  {
+   "id": "ugl2pfo",
+   "cat": "psu",
+   "name": "Водонагрівач Atlantic Steatite CuВодонагрівач Atlantic Steatite Cube VM 100 S4 C 1500W (EG)be VM 100 S4 C 1500W (EG)Кешбек176 ₴17 699₴",
+   "brand": "Водонагрівач",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 1500
+   },
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792158272-img-0-41-1280-3.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 176,
+     "url": "https://www.citrus.ua/vodonagrevateli/vodonagrivach-atlantic-steatite-cube-vm-100-s4-c-1500w-eg-807449.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792158272-img-0-41-1280-3.webp"
+    }
+   ]
+  },
+  {
+   "id": "udezysu",
+   "cat": "psu",
+   "name": "Водонагрівач Atlantic Steatite Cube VM 50 S3 C 1500W (EG)Кешбек129 ₴12 999₴",
+   "brand": "Водонагрівач",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 1500
+   },
+   "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792160999-steatite-cube-50l-front.webp",
+   "offers": [
+    {
+     "store": "Citrus",
+     "price": 129,
+     "url": "https://www.citrus.ua/vodonagrevateli/vodonagrivach-atlantic-steatite-cube-vm-50-s3-c-1500w-eg-807451.html",
+     "stock": "in",
+     "img": "https://cdn.citrus.ua/imgcache/size_180/uploads/shop/1/7/1792160999-steatite-cube-50l-front.webp"
+    }
+   ]
   }
  ]
 }
