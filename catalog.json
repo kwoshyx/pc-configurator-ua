@@ -1,0 +1,602 @@
+{
+ "products": [
+  {
+   "id": "u1g6g5w7",
+   "cat": "cooler",
+   "name": "Кулер процесорний DEEPCOOL CK-11509 (DP-ICAP-11509)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 189,
+     "url": "https://www.foxtrot.com.ua/uk/shop/kuleriy-deepcool-ck-11509-dp-icap-11509.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "u3zfes3",
+   "cat": "case",
+   "name": "Корпус DEEPCOOL CL6600 White (R-CL6600-WHNNA0-G)",
+   "brand": "Корпус",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 11949,
+     "url": "https://www.foxtrot.com.ua/uk/shop/korpusiy-kompyuterniye-deepcool-cl6600-white-r-cl6600-whnna0-g.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "ull3vzm",
+   "cat": "cooler",
+   "name": "Система водяного охолодження DEEPCOOL LE360 V2 Black (R-LE360-BKAMMC-G-2)",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 4129,
+     "url": "https://www.foxtrot.com.ua/uk/shop/kuleriy-deepcool-le360-v2-r-le360-bkammc-g-2.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "uu7c13r",
+   "cat": "cooler",
+   "name": "Кулер процесорний DEEPCOOL AK620 G2 NYX Black (R-AK620G2-BKNNMN-GJD-1)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 3939,
+     "url": "https://www.foxtrot.com.ua/uk/shop/kuleriy-deepcool-ak620-g2-digital-nyx-black-r-ak620g2-bknnmn-gjd-1.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "udlgx7c",
+   "cat": "cooler",
+   "name": "Система водяного охолодження DEEPCOOL LM240 Black (R-LM240-BKDMMC-1)",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 4079,
+     "url": "https://www.foxtrot.com.ua/uk/shop/kuleriy-deepcool-sistema-vodyanogo-oholodzhennya-lm240-black-r-lm240-bkdmmc-1.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "uv7w90",
+   "cat": "cooler",
+   "name": "Система водяного охолодження DEEPCOOL LM240 WH (R-LM240-WHDMMC-1)",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 4079,
+     "url": "https://www.foxtrot.com.ua/uk/shop/kuleriy-deepcool-sistema-vodyanogo-oholodzhennya-lm240-wh-r-lm240-whdmmc-1.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "u16mnpbc",
+   "cat": "cooler",
+   "name": "Кулер процесорний DEEPCOOL AK400 G2 Black (R-AK400G2-BKNNMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png",
+   "offers": [
+    {
+     "store": "Foxtrot",
+     "price": 2009,
+     "url": "https://www.foxtrot.com.ua/uk/shop/kuleriy-deepcool-ak400-g2-black-r-ak400g2-bknnmn-gjd.html",
+     "stock": "in",
+     "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
+    }
+   ]
+  },
+  {
+   "id": "ultrub",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Deepcool GamerStorm PF750X 750W (R-PF750X-HD0B-JGEU)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 750
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 2749,
+     "url": "https://comfy.ua/ua/blok-zhivlennja-dlja-pk-deepcool-gamerstorm-pf750x-750w-r-pf750x-hd0b-jgeu.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1po49q0",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Deepcool GamerStorm PF700X 700W (R-PF700X-HD0B-JGEU)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 700
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 2649,
+     "url": "https://comfy.ua/ua/blok-zhivlennja-dlja-pk-deepcool-gamerstorm-pf700x-700w-r-pf700x-hd0b-jgeu.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ul4bpof",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Deepcool PF750D V2 750W (R-PF750D-HF0B-JGEU-V2)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 750
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 2929,
+     "url": "https://comfy.ua/ua/blok-zhivlennja-dlja-pk-deepcool-pf750d-v2-750w-r-pf750d-hf0b-jgeu-v2.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uujd1g4",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Deepcool GamerStorm PN750M 750W (R-PN750M-FC0B-JGEU)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 750
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 5199,
+     "url": "https://comfy.ua/ua/blok-zhivlennja-dlja-pk-deepcool-gamerstorm-pn750m-750w-r-pn750m-fc0b-jgeu.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u19emwzu",
+   "cat": "case",
+   "name": "Корпусний вентилятор Deepcool XFAN 80 (DP-FDC-XF80)",
+   "brand": "Корпусний",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 443109,
+     "url": "https://comfy.ua/ua/korpusnyj-ventiljator-deepcool-xfan-80-dp-fdc-xf80.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uwo6t24",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Deepcool PF850D V2 850W (R-PF850D-HF0B-JGEU-V2)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 850
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 2999,
+     "url": "https://comfy.ua/ua/blok-zhivlennja-dlja-pk-deepcool-pf850d-v2-850w-r-pf850d-hf0b-jgeu-v2.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1jvjeiy",
+   "cat": "cooler",
+   "name": "Процесорний кулер Deepcool AK620 Digital SE (R-AK620-BKADMN-GJD)",
+   "brand": "Процесорний",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 3159,
+     "url": "https://comfy.ua/ua/procesornij-kuler-deepcool-ak620-digital-se-r-ak620-bkadmn-gjd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ulaxugl",
+   "cat": "psu",
+   "name": "Блок живлення для ПК Deepcool GamerStorm PN850M 850W (R-PN850M-FC0B-JGEU)",
+   "brand": "Блок",
+   "color": "—",
+   "tdp": 0,
+   "perf": 50,
+   "attrs": {
+    "watt": 850
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 536099,
+     "url": "https://comfy.ua/ua/blok-zhivlennja-dlja-pk-deepcool-gamerstorm-pn850m-850w-r-pn850m-fc0b-jgeu.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u9e49by",
+   "cat": "case",
+   "name": "Корпус Deepcool CG530 4F Black (R-CG530-BKADA4-G-1) без БЖ",
+   "brand": "Корпус",
+   "color": "—",
+   "tdp": 5,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Comfy",
+     "price": 4949,
+     "url": "https://comfy.ua/ua/korpus-deepcool-cg530-4f-black-r-cg530-bkada4-g-1-bez-bzh.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uy9u35q",
+   "cat": "cooler",
+   "name": "Кулер для процесора DeepCool AK700 VC WH (R-AK700VC-WHNNMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 4527,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-processora-deepcool-ak700-vc-wh-r-ak700vc-whnnmn-gjd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u58cvtf",
+   "cat": "cooler",
+   "name": "Кулер для процесора DeepCool AK700 VC (R-AK700VC-BKNNMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 4527,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-processora-deepcool-ak700-vc-r-ak700vc-bknnmn-gjd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u11gpr5n",
+   "cat": "cooler",
+   "name": "Кулер для процесора DeepCool AG400 G2 ARGB (R-AG400-BKAMMG2-G)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 1368,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-processora-deepcool-ag400-g2-argb-r-ag400-bkammg2-g.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uny9me0",
+   "cat": "cooler",
+   "name": "Кулер до процесора Deepcool AK400 G2 Black (R-AK400G2-BKNNMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 2582,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-processora-deepcool-ak400-g2-black-r-ak400g2-bknnmn-gjd-1-29713643.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uuzarz4",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Deepcool AK400 Digital SE WH",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 2455,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-deepcool-ak400-digital-se-wh-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1xb8gcz",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Deepcool AG500 BK ARGB V2 (R-AG500-BKAMMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 2644,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-deepcool-ag500-bk-argb-v2-r-ag500-bkammn-gjd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1wy3gpd",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Deepcool AG620 BK ARGB V2 (R-AG620-BKAMMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3841,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-deepcool-ag620-bk-argb-v2-r-ag620-bkammn-gjd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u22j51d",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Deepcool AG620 WH ARGB V2 (R-AG620-WHAMMN-GJD)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3841,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-deepcool-ag620-wh-argb-v2-r-ag620-whammn-gjd.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "udfvsgn",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Deepcool Assassin IV VC VISION (R-ASN4-BKNVMD-G)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 9571,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-deepcool-assassin-iv-vc-vision-r-asn4-bknvmd-g.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "upw3weu",
+   "cat": "cooler",
+   "name": "Система рідинного охолодження Deepcool LQ240 White (R-LQ240-WHDSMC-G-1)",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 8753,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/sistema-zhidkostnogo-ohlazhdenija-deepcool-lq240-white-r-lq240-whdsmc-g-1-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u154qbz5",
+   "cat": "cooler",
+   "name": "Система рідинного охолодження Deepcool LS520 SE White (R-LS520-WHAMMM-G-1)",
+   "brand": "Система",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 6487,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/sistema-zhidkostnogo-ohlazhdenija-deepcool-ls520-se-white-r-ls520-whammm-g-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1u7f6zq",
+   "cat": "cooler",
+   "name": "Кулер до корпусу Deepcool FD12 ARGB WH (R-FD12-WHAPN1-G)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 1062,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-korpusa-deepcool-fd12-argb-wh-r-fd12-whapn1-g.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u12hmdh4",
+   "cat": "cooler",
+   "name": "Кулер до процесора Deepcool AG620 BK ARGB (R-AG620-BKANMN-G-2)",
+   "brand": "Кулер",
+   "color": "—",
+   "tdp": 6,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3750,
+     "url": "https://allo.ua/ua/sistemy-ohlazhdenija/kuler-dlja-processora-deepcool-ag620-bk-argb-r-ag620-bkanmn-g-2-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  }
+ ]
+}
