@@ -2878,6 +2878,226 @@
      "img": null
     }
    ]
+  },
+  {
+   "id": "uwjwhxk",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 Ti Eagle OC 8G (GV-N506TEAGLE OC-8GD) EU [133935]",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 39719,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-gv-n506teagle-oc-8gd-eu-133935.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u6397e8",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti EAGLE OC ICE 16G (GV-N506TEAGLEOC ICE-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 51659,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16g-gv-n506teagleoc-ice-16gd-1-30470689.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1ss2uzw",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti EAGLE OC 16G (GV-N506TEAGLE OC-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 56993,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-ti-eagle-oc-16g-gv-n506teagle-oc-16gd-1-30470637.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u14sjhnk",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti EAGLE OC 8G (GV-N506TEAGLE OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 40107,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-ti-eagle-oc-8g-gv-n506teagle-oc-8gd-1-30470515.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ujooixd",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 EAGLE MAX OC 8G (GV-N5060EAGLEMAX OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 37264,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-eagle-max-oc-8g-gv-n5060eaglemax-oc-8gd-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uejk2t3",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 Ti Eagle OC Ice 16G (GV-N506TEAGLEOC ICE-16GD) EU [133859]",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 59951,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16g-gv-n506teagleoc-ice-16gd-eu-133859-3.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uccqnld",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 EAGLE OC 8G (GV-N5060EAGLE OC-8GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 36069,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-eagle-oc-8g-gv-n5060eagle-oc-8gd-1-30470467.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uyxiuvk",
+   "cat": "gpu",
+   "name": "Відеокарта GIGABYTE GeForce RTX 5060 Ti EAGLE MAX OC 16G (GV-N506TEAGLEMAX OC-16GD)",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 54238,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-ti-eagle-max-oc-16g-gv-n506teaglemax-oc-16gd-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uo5g3x9",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 Eagle OC 8G (GV-N5060EAGLE OC-8GD) EU [133898]",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 38723,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-eagle-oc-8g-gv-n5060eagle-oc-8gd-eu-133898-2.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uwqdqrl",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 Eagle Max OC 8G (GV-N5060EAGLEMAX OC-8GD) UA [154534]",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 41963,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-eagle-max-oc-8g-gv-n5060eaglemax-oc-8gd-ua-154534-2.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uhz21ff",
+   "cat": "gpu",
+   "name": "Відеокарта Gigabyte GeForce RTX 5060 Eagle Max OC 8G (GV-N5060EAGLEMAX OC-8GD) EU [173896]",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 37475,
+     "url": "https://allo.ua/ua/videokarty/videokarta-gigabyte-geforce-rtx-5060-eagle-max-oc-8g-gv-n5060eaglemax-oc-8gd-eu-173896-2.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
   }
  ]
 }
