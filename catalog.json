@@ -2614,6 +2614,139 @@
      "img": "https://files.foxtrot.com.ua/SpecialOffersNew/img_53758_1_12_OfzRzy.png"
     }
    ]
+  },
+  {
+   "id": "uz32k6x",
+   "cat": "ram",
+   "name": "Материнська плата GIGABYTE A520M DS3H WIFI6E Micro-ATX sAM4 AMD A520 4xDDR4 M.2 4xSATA DP HDMI Black",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 8,
+   "perf": 50,
+   "attrs": {
+    "mem": "DDR4"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 6224,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-a520m-ds3h-wifi6e-micro-atx-sam4-amd-a520-4xddr4-m-2-4xsata-dp-hdmi-black.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ubth55m",
+   "cat": "ram",
+   "name": "Материнська плата GIGABYTE A520M H ARGB Micro-ATX sAM4 AMD A520 2xDDR4 M.2 4xSATA DVI HDMI Black",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 8,
+   "perf": 50,
+   "attrs": {
+    "mem": "DDR4"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 4670,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-a520m-h-argb-micro-atx-sam4-amd-a520-2xddr4-m-2-4xsata-dvi-hdmi-black.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uhysczs",
+   "cat": "mb",
+   "name": "Материнська плата ASUS (Socket AM4, AMD A520, Micro-ATX)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "socket": "AM4",
+    "form": "Micro-ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 4223,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-asus-pro-a520m-c-ii-csm-pro-a520m-c-ii-csm-socket-am4-amd-a520-micro-atx.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1i3agh7",
+   "cat": "mb",
+   "name": "Материнська плата Gigabyte A520M K V2 (A520M K V2) (sAM4, AMD A520, Micro-ATX)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "Micro-ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 3275,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-gigabyte-a520m-v2-a520m-v2-sam4-amd-a520-micro-atx-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ud2mon7",
+   "cat": "mb",
+   "name": "Материнська плата ASUS PRIME A520M-A II/CSM (PRIME A520M-A II/CSM) (sAM4, AMD A520, Micro-ATX)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "Micro-ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 13839,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-asus-prime-a520m-ii-csm-prime-a520m-ii-csm-sam4-amd-a520-micro-atx-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u3qmlum",
+   "cat": "ram",
+   "name": "Материнcька плата ASUS TUF GAMING A520M-PLUS II sAM4 A520 4xDDR4 HDMI DVI D-Sub mATX (90MB17G0-M0EAY0)",
+   "brand": "Материнcька",
+   "color": "—",
+   "tdp": 8,
+   "perf": 50,
+   "attrs": {
+    "mem": "DDR4"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 4214,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-asus-tuf-gaming-a520m-plus-ii-90mb17g0-m0eay0.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
   }
  ]
 }
