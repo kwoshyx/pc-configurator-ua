@@ -2747,6 +2747,137 @@
      "img": null
     }
    ]
+  },
+  {
+   "id": "up7fftv",
+   "cat": "mb",
+   "name": "Материнська плата Maxsun iCraft PACIFIC Z890 (MS-ICRAFT PACIFIC Z890) (Socket 1851, Intel Z890, ATX)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 18296,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-maxsun-icraft-z890-pacific-ms-icraft-z890-pacific-socket-1851-intel-z890-atx-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u1vt434e",
+   "cat": "mb",
+   "name": "Материнська плата Maxsun Terminator B850 WIFI (MS-TERMINATOR B850 WIFI) (Socket AM5, AMD B850, Micro-ATX)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "socket": "AM5",
+    "form": "Micro-ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 8581,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-maxsun-terminator-b850m-wifi-ms-terminator-b850m-wifi-socket-am5-amd-b850-micro-atx-1.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "uyccuxs",
+   "cat": "mb",
+   "name": "Материнська плата Maxsun Challenger A520M-K WIFI (MS-CHALLENGER A520M-K WIFI)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "ATX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 4088,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-maxsun-challenger-a520m-k-wifi-ms-challenger-a520m-k-wifi.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u7jieqo",
+   "cat": "mb",
+   "name": "Материнська плата Maxsun Terminator B760ITX D5 (Socket 1700, Intel B760, Mini-ITX)",
+   "brand": "Материнська",
+   "color": "—",
+   "tdp": 15,
+   "perf": 50,
+   "attrs": {
+    "form": "Mini-ITX"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 6787,
+     "url": "https://allo.ua/ua/materinskie-platy/materinskaja-plata-maxsun-terminator-b760itx-d5-ms-challenger-b760itx-d5-socket-1700-intel-b760-mini-itx.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "u17gt2m2",
+   "cat": "gpu",
+   "name": "Відеокарта maxsun amd radeon ms-rx550 tf 4g h1",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 200,
+   "perf": 50,
+   "attrs": {},
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 6870,
+     "url": "https://allo.ua/ua/videokarty/videokarta-maxsun-amd-radeon-ms-rx550-tf-4g-h1-1-30469755.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
+  },
+  {
+   "id": "ubb1gr6",
+   "cat": "ram",
+   "name": "Відеокарта Maxsun AMD Radeon RX 550 4G TF H1 (MS-RX550) (GDDR5, 128 bit, )",
+   "brand": "Відеокарта",
+   "color": "—",
+   "tdp": 8,
+   "perf": 50,
+   "attrs": {
+    "mem": "DDR5"
+   },
+   "img": null,
+   "offers": [
+    {
+     "store": "Allo",
+     "price": 6903,
+     "url": "https://allo.ua/ua/videokarty/videokarta-maxsun-amd-radeon-rx-550-4g-tf-h1-ms-rx550-gddr5-128-bit.html",
+     "stock": "in",
+     "img": null
+    }
+   ]
   }
  ]
 }
